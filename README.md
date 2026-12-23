@@ -274,6 +274,6 @@ See [`LICENSE`](LICENSE) for details.
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=20&duration=2500&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&height=40&lines=BUILT+WITH+PYTHON;MADE+BY+OMNEX" alt="Made by OmneX">
 
-**[ム OmneX](https://github.com/oxcodexx)**
+
 
 </div>
