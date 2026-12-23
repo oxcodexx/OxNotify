@@ -1,6 +1,6 @@
  <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:00C6FF,50:7F00FF,100:FF00CC&text=OXNOTIFY&fontSize=72&fontColor=FFFFFF&fontAlignY=42&desc=WINDOWS%20REMINDER%20%26%20NOTIFICATION%20UTILITY&descSize=16&descAlignY=63&animation=twinkling&stroke=FFFFFF&strokeWidth=1" width="100%" alt="OxNotify gradient banner">
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:00C6FF,50:7F00FF,100:FF00CC&amp;height=230&amp;section=header&amp;text=OXNOTIFY&amp;fontSize=72&amp;fontColor=FFFFFF&amp;animation=twinkling" width="100%" alt="OxNotify">
 
 <br>
 
@@ -12,12 +12,12 @@
 
 <br><br>
 
-<img src="https://img.shields.io/badge/PYTHON-3.12+-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-<img src="https://img.shields.io/badge/PLATFORM-WINDOWS-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Windows">
-<img src="https://img.shields.io/badge/INTERFACE-CLI-7F00FF?style=for-the-badge&logo=windows-terminal&logoColor=white" alt="CLI">
-<img src="https://img.shields.io/badge/LICENSE-MIT-00B894?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="MIT License">
+<img src="https://img.shields.io/badge/PYTHON-3.12+-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python">
+<img src="https://img.shields.io/badge/PLATFORM-WINDOWS-0078D4?style=for-the-badge&amp;logo=windows&amp;logoColor=white" alt="Windows">
+<img src="https://img.shields.io/badge/INTERFACE-CLI-7F00FF?style=for-the-badge&amp;logo=windows-terminal&amp;logoColor=white" alt="CLI">
+<img src="https://img.shields.io/badge/LICENSE-MIT-00B894?style=for-the-badge&amp;logo=opensourceinitiative&amp;logoColor=white" alt="MIT License">
 
-<br><br>
+</div>
 
 <a href="https://github.com/oxcodexx/OxNotify">
 <img src="https://img.shields.io/badge/EXPLORE%20THE%20REPOSITORY-111827?style=for-the-badge&logo=github&logoColor=white" alt="Explore Repository">
@@ -260,18 +260,4 @@ See [`LICENSE`](LICENSE) for details.
 
 <br><br>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=900&size=22&duration=2500&pause=900&color=00C6FF&center=true&vCenter=true&width=550&height=45&lines=BUILT+WITH+PYTHON;ENGINEERED+BY+OMNEX;SIMPLE+TOOLS.+USEFUL+SOLUTIONS." alt="Built with Python by OmneX">
 
-<br>
-
-<strong><a href="https://github.com/oxcodexx">OmneX</a></strong>
-
-<br><br>
-
-<sub><strong>Simple tools. Useful solutions.</strong></sub>
-
-<br><br>
-
-<a href="#top"><strong>BACK TO TOP ↑</strong></a>
-
-</div>
