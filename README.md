@@ -23,10 +23,10 @@
 
 <br><br>
 
-<a href="#features"><strong>FEATURES</strong></a> &nbsp; ◆ &nbsp;
-<a href="#installation"><strong>INSTALLATION</strong></a> &nbsp; ◆ &nbsp;
-<a href="#usage"><strong>USAGE</strong></a> &nbsp; ◆ &nbsp;
-<a href="#configuration"><strong>CONFIGURATION</strong></a> &nbsp; ◆ &nbsp;
+<a href="#features"><strong>FEATURES</strong></a> &nbsp; 〄 &nbsp;
+<a href="#installation"><strong>INSTALLATION</strong></a> &nbsp; ⎙ &nbsp;
+<a href="#usage"><strong>USAGE</strong></a> &nbsp; ⤹🜲›  &nbsp;
+<a href="#configuration"><strong>CONFIGURATION</strong></a> &nbsp;  ☕︎ &nbsp;
 <a href="#support"><strong>SUPPORT</strong></a>
 
 </div>
@@ -251,7 +251,7 @@ OxNotify uses Python and the following external library:
 <br><br>
 
 <a href="https://github.com/oxcodexx/OxNotify/issues">
-<img src="https://img.shields.io/badge/FIND_AN_ISSUE-161B22?style=for-the-badge&logo=github&logoColor=white" alt="Find an Issue">
+<img src="https://img.shields.io/badge/FIND_AN_ISSUE-161B22?style=for-the-badge&logo=github&logoColor=white" alt="Report an Issue">
 </a>
 
 </div>
