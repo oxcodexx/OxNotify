@@ -25,8 +25,8 @@
 
 <a href="#features"><strong>FEATURES</strong></a> &nbsp; 〄 &nbsp;
 <a href="#installation"><strong>INSTALLATION</strong></a> &nbsp; ⎙ &nbsp;
-<a href="#usage"><strong>USAGE</strong></a> &nbsp; ⤹🜲›  &nbsp;
-<a href="#configuration"><strong>CONFIGURATION</strong></a> &nbsp;  ☕︎ &nbsp;
+<a href="#usage"><strong>USAGE</strong></a> &nbsp; ⤹🜲› &nbsp;
+<a href="#configuration"><strong>CONFIGURATION</strong></a> &nbsp; ☕︎ &nbsp;
 <a href="#support"><strong>SUPPORT</strong></a>
 
 </div>
@@ -104,34 +104,203 @@ Keep track of application activity through rotating log files.
 
 - **Windows 10 / 11**
 - **Python 3.12 or newer**
+- **Git**
 - **pip**
 
-### 1. Clone the repository
+### 1. Install Git
+
+OxNotify is hosted on GitHub. You need Git to clone the repository.
+
+**Option A — Install using Windows Package Manager**
+
+Open PowerShell and run:
+
+```powershell
+winget install --id Git.Git -e --source winget
+```
+
+**Option B — Download the installer**
+
+Download Git for Windows from the official website:
+
+https://git-scm.com/install/windows
+
+Run the installer and select:
+
+**Git from the command line and also from 3rd-party software**
+
+This option adds Git to your Windows PATH.
+
+### 2. Verify Git installation
+
+Close and reopen PowerShell, then run:
+
+```powershell
+git --version
+```
+
+If Git is installed correctly, it will display its version.
+
+**If Git is installed but the command is not recognized:**
+
+First check whether Git exists at the default location:
+
+```powershell
+Test-Path "C:\Program Files\Git\cmd\git.exe"
+```
+
+If the result is `True`, temporarily add Git to the current PowerShell session:
+
+```powershell
+$env:Path += ";C:\Program Files\Git\cmd"
+```
+
+Now check again:
+
+```powershell
+git --version
+```
+
+**To add Git permanently to PATH:**
+
+1. Search for `Environment Variables` in Windows Search.
+2. Open **Edit the system environment variables**.
+3. Select **Environment Variables**.
+4. Under User variables, select `Path` and click **Edit**.
+5. Click **New** and add:
+
+```text
+C:\Program Files\Git\cmd
+```
+
+6. Save all changes and restart PowerShell.
+
+If Git was installed in a different directory, use that installation's actual `cmd` directory instead.
+
+### 3. Install Python
+
+Download Python from:
+
+https://www.python.org/downloads/
+
+Install Python 3.12 or newer.
+
+Verify the installation:
+
+```powershell
+py -3.12 --version
+```
+
+If the command is not recognized, check your Python installation and PATH configuration.
+
+### 4. Clone the repository
+
+Open PowerShell or Git Bash and run:
 
 ```bash
 git clone https://github.com/oxcodexx/OxNotify.git
+```
+
+Enter the project directory:
+
+```bash
 cd OxNotify
 ```
 
-### 2. Install dependencies
+### 5. Install dependencies
 
 ```bash
-pip install -r requirements.txt
+py -3.12 -m pip install -r requirements.txt
 ```
 
-### 3. Launch OxNotify
+### 6. Launch OxNotify
 
-Use the included Windows batch launcher:
+OxNotify includes a Windows batch launcher:
+
+```text
+oxnotify.bat
+```
+
+**Using PowerShell**
+
+PowerShell does not automatically execute programs from the current directory.
+
+Use:
+
+```powershell
+.\oxnotify.bat --help
+```
+
+**Using Command Prompt (CMD)**
+
+Inside the project directory, you can run:
 
 ```cmd
 oxnotify.bat --help
 ```
 
-If the project directory is added to your Windows PATH, you can also run:
+**Using Python directly**
 
-```cmd
-oxnotify --help
+You can also bypass the batch launcher:
+
+```powershell
+py -3.12 main.py --help
 ```
+
+### 7. Add OxNotify to Windows PATH (Optional)
+
+If you want to run `oxnotify.bat` from any directory without navigating into the project folder, add the OxNotify project directory to your User PATH.
+
+For example, if your project is located at:
+
+```text
+C:\Users\DUKE\OxNotify
+```
+
+Follow these steps:
+
+1. Search for `Environment Variables` in Windows Search.
+2. Open **Edit the system environment variables**.
+3. Click **Environment Variables**.
+4. Under User variables, select `Path`.
+5. Click **Edit**, then **New**.
+6. Add your actual OxNotify project directory:
+
+```text
+C:\Users\DUKE\OxNotify
+```
+
+7. Save the changes and restart your terminal.
+
+Now you can run:
+
+```powershell
+oxnotify.bat --help
+```
+
+You can also run commands from other directories:
+
+```powershell
+oxnotify.bat --status
+```
+
+**If the batch launcher still does not work:**
+
+Check whether the Python launcher is available:
+
+```powershell
+py -3.12 --version
+```
+
+Check whether the batch file exists:
+
+```powershell
+Test-Path "C:\Users\DUKE\OxNotify\oxnotify.bat"
+```
+
+If the launcher is missing or Python cannot be found, verify the project path and Python installation.
+
+---
 
 <a id="usage"></a>
 
