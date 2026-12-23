@@ -1,6 +1,6 @@
  <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C6FF,45:7F00FF,100:FF00CC&height=250&section=header&text=OXNOTIFY&fontSize=76&fontColor=FFFFFF&fontAlignY=40&animation=twinkling&stroke=FFFFFF&strokeWidth=2" width="100%" alt="OXNOTIFY">
+<img src="https://capsule-render.vercel.app/api?type=cylinder&height=260&color=0:050816,25:14213D,55:5A189A,80:7B2CBF,100:00C6FF&text=ム%20OXNOTIFY&fontSize=76&fontColor=FFFFFF&fontAlignY=50&animation=twinkling&stroke=00C6FF&strokeWidth=2" width="100%" alt="ム OXNOTIFY 3D header">
 
 <br>
 
@@ -232,13 +232,27 @@ OxNotify uses Python and the following external library:
 
 <a id="support"></a>
 
-## ☕ Support the Developer
-
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=900&size=32&duration=2200&pause=800&color=FF6B6B&center=true&vCenter=true&width=750&height=65&lines=BUY+THE+DEV+A+COFFEE" alt="Buy the dev a coffee">
+## ☕ Support the Developer
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=23&duration=2500&pause=900&color=7F00FF&center=true&vCenter=true&width=750&height=55&lines=SUPPORT+INDEPENDENT+DEVELOPMENT" alt="Support independent development">
+<br>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=900&size=34&duration=2000&pause=800&color=FF6B6B&center=true&vCenter=true&width=800&height=75&lines=BUY+THE+DEV+A+COFFEE" alt="Buy the dev a coffee">
+
+<br>
+
+<img src="https://capsule-render.vercel.app/api?type=cylinder&height=115&color=0:FF6B6B,35:FF8E53,70:7F00FF,100:00C6FF&text=ム%20OX&fontSize=48&fontColor=FFFFFF&fontAlignY=50&animation=twinkling&stroke=FFFFFF&strokeWidth=1" width="75%" alt="3D OX symbol">
+
+<br>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=900&size=25&duration=2400&pause=900&color=00C6FF&center=true&vCenter=true&width=800&height=65&lines=SUPPORT+INDEPENDENT+DEVELOPMENT" alt="Support independent development">
+
+<br><br>
+
+<a href="https://github.com/oxcodexx/OxNotify/issues">
+<img src="https://img.shields.io/badge/FIND_AN_ISSUE-161B22?style=for-the-badge&logo=github&logoColor=white" alt="Find an Issue">
+</a>
 
 </div>
 
@@ -260,7 +274,6 @@ See [`LICENSE`](LICENSE) for details.
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=20&duration=2500&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&height=40&lines=BUILT+WITH+PYTHON;MADE+BY+OMNEX" alt="Made by OmneX">
 
-**[OmneX](https://github.com/oxcodexx)**
+**[ム OmneX](https://github.com/oxcodexx)**
 
 </div>
-
