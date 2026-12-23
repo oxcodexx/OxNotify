@@ -1,0 +1,8 @@
+{
+    "app_name": "OXNotify",
+    "version": "1.0.0",
+    "title": "OXNotify",
+    "timeout": 8,
+    "check_interval": 2,
+    "image": null
+}
