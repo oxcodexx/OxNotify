@@ -1,35 +1,33 @@
  <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:00C6FF,50:7F00FF,100:FF00CC&amp;height=230&amp;section=header&amp;text=OXNOTIFY&amp;fontSize=72&amp;fontColor=FFFFFF&amp;animation=twinkling" width="100%" alt="OxNotify">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C6FF,45:7F00FF,100:FF00CC&height=250&section=header&text=OXNOTIFY&fontSize=76&fontColor=FFFFFF&fontAlignY=40&animation=twinkling&stroke=FFFFFF&strokeWidth=2" width="100%" alt="OXNOTIFY">
 
 <br>
 
-<strong>A lightweight reminder service built with Python.</strong>
+### A lightweight reminder service built with Python.
+
+**Schedule tasks. Manage reminders. Stay on track.**
 
 <br>
 
-<strong>Schedule tasks. Manage reminders. Stay on track.</strong>
+<img src="https://img.shields.io/badge/PYTHON-3.12+-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+<img src="https://img.shields.io/badge/PLATFORM-WINDOWS-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Windows">
+<img src="https://img.shields.io/badge/INTERFACE-CLI-7F00FF?style=for-the-badge&logo=windows-terminal&logoColor=white" alt="CLI">
+<img src="https://img.shields.io/badge/LICENSE-MIT-00B894?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="MIT License">
 
 <br><br>
 
-<img src="https://img.shields.io/badge/PYTHON-3.12+-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python">
-<img src="https://img.shields.io/badge/PLATFORM-WINDOWS-0078D4?style=for-the-badge&amp;logo=windows&amp;logoColor=white" alt="Windows">
-<img src="https://img.shields.io/badge/INTERFACE-CLI-7F00FF?style=for-the-badge&amp;logo=windows-terminal&amp;logoColor=white" alt="CLI">
-<img src="https://img.shields.io/badge/LICENSE-MIT-00B894?style=for-the-badge&amp;logo=opensourceinitiative&amp;logoColor=white" alt="MIT License">
-
-</div>
-
 <a href="https://github.com/oxcodexx/OxNotify">
-<img src="https://img.shields.io/badge/EXPLORE%20THE%20REPOSITORY-111827?style=for-the-badge&logo=github&logoColor=white" alt="Explore Repository">
+<img src="https://img.shields.io/badge/EXPLORE_THE_REPOSITORY-111827?style=for-the-badge&logo=github&logoColor=white" alt="Explore Repository">
 </a>
 
 <br><br>
 
-<a href="#features"><strong>Features</strong></a> &nbsp; ◆ &nbsp;
-<a href="#installation"><strong>Installation</strong></a> &nbsp; ◆ &nbsp;
-<a href="#usage"><strong>Usage</strong></a> &nbsp; ◆ &nbsp;
-<a href="#configuration"><strong>Configuration</strong></a> &nbsp; ◆ &nbsp;
-<a href="#support"><strong>Support</strong></a>
+<a href="#features"><strong>FEATURES</strong></a> &nbsp; ◆ &nbsp;
+<a href="#installation"><strong>INSTALLATION</strong></a> &nbsp; ◆ &nbsp;
+<a href="#usage"><strong>USAGE</strong></a> &nbsp; ◆ &nbsp;
+<a href="#configuration"><strong>CONFIGURATION</strong></a> &nbsp; ◆ &nbsp;
+<a href="#support"><strong>SUPPORT</strong></a>
 
 </div>
 
@@ -41,7 +39,9 @@
 
 It runs a background service that checks scheduled reminders and sends desktop notifications when they become due.
 
-The entire application is controlled through a simple command-line interface, keeping reminder management straightforward and efficient.
+The application is controlled through a simple command-line interface, keeping reminder management straightforward and efficient.
+
+<a id="features"></a>
 
 ## Features
 
@@ -96,6 +96,8 @@ Keep track of application activity through rotating log files.
 </tr>
 </table>
 
+<a id="installation"></a>
+
 ## Installation
 
 ### Requirements
@@ -104,20 +106,20 @@ Keep track of application activity through rotating log files.
 - **Python 3.12 or newer**
 - **pip**
 
-### Clone the repository
+### 1. Clone the repository
 
 ```bash
 git clone https://github.com/oxcodexx/OxNotify.git
 cd OxNotify
 ```
 
-### Install dependencies
+### 2. Install dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### Launch OxNotify
+### 3. Launch OxNotify
 
 Use the included Windows batch launcher:
 
@@ -130,6 +132,8 @@ If the project directory is added to your Windows PATH, you can also run:
 ```cmd
 oxnotify --help
 ```
+
+<a id="usage"></a>
 
 ## Usage
 
@@ -188,6 +192,8 @@ oxnotify.bat --task-disable 1
 oxnotify.bat --help
 ```
 
+<a id="configuration"></a>
+
 ## Configuration
 
 OxNotify stores its configuration and reminder data locally.
@@ -226,21 +232,13 @@ OxNotify uses Python and the following external library:
 
 <a id="support"></a>
 
-## ☕︎ Support the Developer
+## ☕ Support the Developer
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=900&size=30&duration=2200&pause=700&color=FF6B6B&center=true&vCenter=true&width=600&height=65&lines=BUY+THE+DEV+A+COFFEE;SUPPORT+INDEPENDENT+DEVELOPMENT;KEEP+BUILDING.+KEEP+CREATING." alt="Buy the dev a coffee">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=900&size=32&duration=2200&pause=800&color=FF6B6B&center=true&vCenter=true&width=750&height=65&lines=BUY+THE+DEV+A+COFFEE" alt="Buy the dev a coffee">
 
-<br><br>
-
-<strong>Found a bug or have an idea?</strong>
-
-<br><br>
-
-<a href="https://github.com/oxcodexx/OxNotify/issues">
-<img src="https://img.shields.io/badge/OPEN%20AN%20ISSUE-161B22?style=for-the-badge&logo=github&logoColor=white" alt="Open an Issue">
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=23&duration=2500&pause=900&color=7F00FF&center=true&vCenter=true&width=750&height=55&lines=SUPPORT+INDEPENDENT+DEVELOPMENT" alt="Support independent development">
 
 </div>
 
@@ -256,8 +254,13 @@ See [`LICENSE`](LICENSE) for details.
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:00C6FF,50:7F00FF,100:FF00CC" width="100%" alt="Gradient divider">
+<img src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:00C6FF,50:7F00FF,100:FF00CC" width="100%" alt="Gradient divider">
 
 <br><br>
 
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=20&duration=2500&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&height=40&lines=BUILT+WITH+PYTHON;MADE+BY+OMNEX" alt="Made by OmneX">
+
+**[OmneX](https://github.com/oxcodexx)**
+
+</div>
 
